@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.sqlite
+*.key
+signal.png
+.venv/

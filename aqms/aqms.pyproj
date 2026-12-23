@@ -24,9 +24,14 @@
     <Compile Include="aqms.py" />
     <Compile Include="config.py" />
     <Compile Include="src\buffer.py" />
+    <Compile Include="src\crypto.py" />
+    <Compile Include="src\db.py" />
+    <Compile Include="src\hardware_model.py" />
     <Compile Include="src\processing.py" />
+    <Compile Include="src\repository.py" />
     <Compile Include="src\sampler.py" />
     <Compile Include="src\sensor.py" />
+    <Compile Include="src\visualize.py" />
     <Compile Include="src\__init__.py" />
   </ItemGroup>
   <ItemGroup>
